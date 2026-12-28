@@ -4,10 +4,10 @@
     "url": "https://arcafin.fr",
     "icon": "https://icons.duckduckgo.com/ip3/arcafin.fr.ico",
     "slug": "arca-home",
-    "status": "up",
+    "status": "down",
     "uptime": "95.30%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.80%",
     "time": 510,
@@ -20,7 +20,8 @@
       "2026-08-14": 55,
       "2026-08-19": 58,
       "2026-10-21": 289,
-      "2026-10-24": 200
+      "2026-10-24": 200,
+      "2026-12-28": 1
     }
   },
   {
@@ -28,13 +29,13 @@
     "url": "https://mx.arcafin.fr",
     "icon": "https://icons.duckduckgo.com/ip3/mx.arcafin.fr.ico",
     "slug": "hermes",
-    "status": "up",
-    "uptime": "86.74%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "86.76%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.05%",
-    "time": 914,
+    "time": 915,
     "timeDay": 658,
     "timeWeek": 810,
     "timeMonth": 803,
@@ -50,7 +51,8 @@
       "2026-10-24": 1428,
       "2026-10-23": 1440,
       "2026-10-22": 1440,
-      "2026-10-21": 644
+      "2026-10-21": 644,
+      "2026-12-28": 0
     }
   },
   {
@@ -58,17 +60,17 @@
     "url": "https://s.arcafin.fr/rest/v3/health",
     "icon": "https://icons.duckduckgo.com/ip3/s.arcafin.fr.ico",
     "slug": "shlink",
-    "status": "up",
-    "uptime": "96.85%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "96.86%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.73%",
     "time": 572,
-    "timeDay": 565,
-    "timeWeek": 633,
-    "timeMonth": 762,
-    "timeYear": 597,
+    "timeDay": 386,
+    "timeWeek": 580,
+    "timeMonth": 744,
+    "timeYear": 596,
     "dailyMinutesDown": {
       "2026-02-27": 431,
       "2026-07-04": 78,
@@ -79,7 +81,8 @@
       "2026-10-24": 1440,
       "2026-10-23": 1440,
       "2026-10-22": 1440,
-      "2026-10-21": 643
+      "2026-10-21": 643,
+      "2026-12-28": 0
     }
   }
 ]
